@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ガレージハウス「土間の家」｜見学予約受付中</title>
+<meta name="description" content="愛車と暮らす2LDK＋インナーガレージ。天井高3.6m・床荷重対応・水道電源付き。全8区画、残り3区画。現地見学は予約制です。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#16202B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ガレージハウス「土間の家」">
+<meta property="og:image" content="./images/og.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ══════════════════════════════════════════════════════════════
+   土間の家 / DOMA — ガレージハウス
+   ──────────────────────────────────────────────────────────────
+   これまで3本(白磁の明朝／乳白の丸ゴシック／黒地のコンデンス)と
+   重ならないよう、本案は「建築図面」を意匠の出発点にする。
+     骨格 : Zen Kaku Gothic New。角ゴシックだが線が細く、図面の
+            引き出し線と同居できる。数値は Archivo(等幅数字)。
+     色   : 濃紺(#16202B) × コンクリート灰 × 琥珀(#D99A2B)。
+            琥珀は「ガレージの灯り」。CTAと寸法線だけに使う。
+     signature : 仕様を寸法線つきの図面として組む。不動産で最も
+                 知りたいのは寸法であり、それを文章ではなく
+                 図面の作法で見せることが差別化そのものになる。
+   ══════════════════════════════════════════════════════════════ */
+:root{
+  --navy:#16202B; --navy-2:#22303F; --steel:#4C5A68;
+  --paper:#F4F2ED; --paper-2:#E4E2DB; --conc:#B9BAB6;
+  --amber:#D99A2B; --amber-d:#B87D18;
+  --ink:#16202B; --ink-2:#6A7480;
+  --line:rgba(22,32,43,.16); --line-w:rgba(244,242,237,.16);
+
+  --f-ja:'Zen Kaku Gothic New',system-ui,sans-serif;
+  --f-num:'Archivo',system-ui,sans-serif;
+
+  --fs-hero:clamp(1.9rem,7.4vw,3.4rem);
+  --fs-h2:clamp(1.4rem,5.4vw,2.15rem);
+  --fs-h3:clamp(1.05rem,4vw,1.3rem);
+  --fs-lead:clamp(.9375rem,3.6vw,1.0625rem);
+  --fs-sm:.8125rem; --fs-xs:.6875rem;
+
+  --gut:1.375rem; --sect:clamp(3.75rem,12vw,6.5rem);
+  --well:640px; --wide:1120px; --bar:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-ja);
+  font-size:.9375rem;line-height:1.9;letter-spacing:.015em;padding-bottom:var(--bar);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.sect{padding:var(--sect) var(--gut)}
+.sect--alt{background:var(--paper-2)}
+.sect--navy{background:var(--navy);color:var(--paper)}
+.well{max-width:var(--well);margin-inline:auto}
+.wide{max-width:var(--wide);margin-inline:auto}
+
+/* 図面の見出し番号。実際に順序のある内容にのみ使う */
+.eyebrow{font-family:var(--f-num);font-size:var(--fs-xs);font-weight:600;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--amber-d);margin:0 0 .7rem;display:flex;align-items:center;gap:.6rem}
+.eyebrow::after{content:'';flex:1;height:1px;background:currentColor;opacity:.3}
+.sect--navy .eyebrow{color:var(--amber)}
+.h2{font-size:var(--fs-h2);font-weight:700;line-height:1.5;letter-spacing:.02em;margin:0 0 .9rem}
+.h2 em{font-style:normal;color:var(--amber-d)}
+.sect--navy .h2 em{color:var(--amber)}
+.lead{font-size:var(--fs-lead);color:var(--ink-2);margin:0 0 2.25rem}
+.sect--navy .lead{color:rgba(244,242,237,.68)}
+.fine{font-size:var(--fs-sm);line-height:1.85;color:var(--ink-2);opacity:.85;margin:1.5rem 0 0}
+.sect--navy .fine{color:rgba(244,242,237,.6)}
+
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.1rem;
+  width:100%;min-height:66px;padding:.9rem 1.5rem;border:0;border-radius:3px;
+  background:var(--amber);color:var(--navy);font-family:var(--f-ja);font-size:1.0625rem;font-weight:700;
+  letter-spacing:.06em;text-decoration:none;cursor:pointer;
+  box-shadow:0 2px 0 var(--amber-d),0 10px 24px rgba(217,154,43,.28);
+  transition:transform .16s ease,box-shadow .16s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 3px 0 var(--amber-d),0 14px 30px rgba(217,154,43,.34)}
+.btn:active{transform:translateY(2px);box-shadow:0 0 0 var(--amber-d)}
+.btn small{font-family:var(--f-num);font-size:.6875rem;font-weight:500;letter-spacing:.12em;opacity:.78}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none}
+
+/* ── ヘッダー ── */
+.hd{display:flex;align-items:center;justify-content:space-between;padding:.95rem var(--gut);border-bottom:1px solid var(--line)}
+.hd__l{display:flex;align-items:baseline;gap:.55rem}
+.hd__ja{font-size:1.0625rem;font-weight:700;letter-spacing:.14em}
+.hd__en{font-family:var(--f-num);font-size:.5625rem;font-weight:500;letter-spacing:.24em;color:var(--ink-2)}
+.hd__r{font-family:var(--f-num);font-size:.6875rem;font-weight:600;letter-spacing:.12em;color:var(--amber-d);
+  border:1px solid var(--amber);padding:.3rem .65rem;border-radius:2px}
+
+/* ── ヒーロー ── */
+.hero{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+.hero__pic{position:relative;aspect-ratio:16/10;overflow:hidden}
+.hero__pic img{width:100%;height:100%;object-fit:cover}
+.hero__in{padding:2rem var(--gut) var(--sect)}
+.hero__kick{display:inline-block;background:var(--navy);color:var(--paper);font-family:var(--f-num);
+  font-size:.6875rem;font-weight:600;letter-spacing:.16em;padding:.3rem .75rem;border-radius:2px;margin-bottom:1rem}
+.hero__ttl{font-size:var(--fs-hero);font-weight:700;line-height:1.42;letter-spacing:.02em;margin:0 0 1rem}
+.hero__ttl em{font-style:normal;color:var(--amber-d)}
+.hero__sub{font-size:var(--fs-lead);color:var(--ink-2);margin:0 0 1.75rem;max-width:34em}
+.hero__spec{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);margin:0 0 1.75rem;padding:0;list-style:none}
+.hero__spec li{background:var(--paper);padding:.85rem .9rem}
+.hero__spec .k{font-family:var(--f-num);font-size:.5625rem;font-weight:600;letter-spacing:.16em;color:var(--ink-2);margin:0 0 .15rem}
+.hero__spec .v{margin:0;font-family:var(--f-num);font-size:1.5rem;font-weight:600;line-height:1.1}
+.hero__spec .v i{font-style:normal;font-family:var(--f-ja);font-size:.75rem;font-weight:500;margin-left:.15em;color:var(--ink-2)}
+.hero__cta{max-width:420px}
+.hero__note{margin:.85rem 0 0;font-size:var(--fs-sm);color:var(--ink-2)}
+@media(min-width:900px){
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,3.5rem);align-items:center;
+        max-width:var(--wide);margin-inline:auto;padding:2.5rem var(--gut) var(--sect)}
+  .hero__pic{aspect-ratio:4/3;border-radius:3px;order:2}
+  .hero__in{padding:0;order:1}
+  .hero__spec{grid-template-columns:repeat(4,1fr)}
+}
+
+/* ══ シグネチャー : 寸法線つきの図面スペック ══ */
+.dwg{background:var(--paper);border:1px solid var(--navy);padding:1.5rem 1.25rem 1.25rem;position:relative}
+/* 方眼。図面であることを地の模様で伝える */
+.dwg__grid{position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:22px 22px}
+.dwg__in{position:relative}
+.dwg__ttl{font-family:var(--f-num);font-size:.625rem;font-weight:600;letter-spacing:.2em;color:var(--ink-2);margin:0 0 1.25rem;
+  display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:.5rem}
+.dim{display:grid;gap:1.35rem;padding:0;margin:0;list-style:none}
+.dim__row{display:grid;grid-template-columns:1fr auto;gap:.5rem;align-items:end}
+.dim__n{font-size:var(--fs-sm);font-weight:700;margin:0}
+.dim__d{margin:.15rem 0 0;font-size:var(--fs-xs);color:var(--ink-2);line-height:1.7}
+.dim__v{font-family:var(--f-num);font-size:1.6rem;font-weight:600;line-height:1;white-space:nowrap;text-align:right}
+.dim__v i{font-style:normal;font-family:var(--f-ja);font-size:.75rem;font-weight:500;color:var(--ink-2);margin-left:.15em}
+/* 寸法線。両端に矢羽根を立てる */
+.dim__bar{position:relative;height:16px;margin-top:.5rem;grid-column:1/-1}
+.dim__bar::before{content:'';position:absolute;left:0;right:0;top:8px;height:1px;background:var(--amber-d)}
+.dim__bar::after{content:'';position:absolute;left:0;top:3px;width:1px;height:11px;background:var(--amber-d);
+  box-shadow:calc(100% - 1px) 0 0 var(--amber-d)}
+.dim__fill{position:absolute;left:0;top:6px;height:5px;background:var(--amber);opacity:.35;width:var(--w,50%)}
+
+/* ── 区画 ── */
+.units{display:grid;gap:1px;background:var(--line-w);border:1px solid var(--line-w);padding:0;margin:0 0 1.25rem;list-style:none}
+.unit{background:var(--navy);padding:1.15rem 1.1rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center}
+.unit--sold{opacity:.42}
+.unit__no{font-family:var(--f-num);font-size:1.35rem;font-weight:600;color:var(--amber);line-height:1}
+.unit--sold .unit__no{color:rgba(244,242,237,.5)}
+.unit__t{font-size:.875rem;font-weight:700;margin:0}
+.unit__d{margin:0;font-size:var(--fs-xs);color:rgba(244,242,237,.6)}
+.unit__s{font-family:var(--f-num);font-size:.625rem;font-weight:600;letter-spacing:.12em;
+  border:1px solid var(--amber);color:var(--amber);padding:.22rem .55rem;border-radius:2px;white-space:nowrap}
+.unit--sold .unit__s{border-color:rgba(244,242,237,.3);color:rgba(244,242,237,.5)}
+
+/* ── 見せ場ギャラリー ── */
+.gal{display:grid;gap:1rem;padding:0;margin:0;list-style:none}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.gal figcaption{margin-top:.55rem;font-size:var(--fs-sm);color:var(--ink-2);display:grid;grid-template-columns:auto 1fr;gap:.5rem}
+.gal figcaption b{font-family:var(--f-num);font-size:.625rem;font-weight:600;letter-spacing:.14em;color:var(--amber-d);padding-top:.25em}
+@media(min-width:760px){.gal{grid-template-columns:1fr 1fr;gap:1.5rem}}
+
+/* ── 使い方の提案 ── */
+.uses{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);padding:0;margin:0;list-style:none}
+.use{background:var(--paper);padding:1.3rem 1.2rem}
+.use__t{font-size:var(--fs-h3);font-weight:700;margin:0 0 .35rem;display:flex;align-items:baseline;gap:.6rem}
+.use__t span{font-family:var(--f-num);font-size:.625rem;font-weight:600;letter-spacing:.16em;color:var(--amber-d)}
+.use__d{margin:0;font-size:var(--fs-sm);color:var(--ink-2);line-height:1.85}
+@media(min-width:760px){.uses{grid-template-columns:repeat(3,1fr)}}
+
+/* ── 声 ── */
+.voices{display:grid;gap:1rem;padding:0;margin:0;list-style:none}
+.voice{background:var(--paper);border:1px solid var(--line);padding:1.35rem 1.25rem}
+.voice__top{display:flex;align-items:center;gap:.75rem;margin-bottom:.8rem}
+.voice__av{width:46px;height:46px;border-radius:50%;overflow:hidden;flex:none}
+.voice__nm{font-weight:700;font-size:.875rem;margin:0}
+.voice__ag{font-family:var(--f-num);font-size:.6875rem;letter-spacing:.08em;color:var(--ink-2);margin:0}
+.voice__h{font-weight:700;color:var(--amber-d);margin:0 0 .35rem;font-size:.9375rem}
+.voice__b{margin:0;font-size:var(--fs-sm);color:var(--ink-2);line-height:1.85}
+@media(min-width:820px){.voices{grid-template-columns:1fr 1fr}}
+
+/* ── FAQ ── */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:grid;grid-template-columns:1.5rem 1fr 15px;align-items:start;gap:.75rem;padding:1.15rem 0;
+  font-weight:700;font-size:.9375rem;line-height:1.7;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:'Q';font-family:var(--f-num);font-size:1.05rem;font-weight:600;color:var(--amber-d);line-height:1.5}
+.faq summary::after{content:'';margin-top:.6em;width:10px;height:10px;border-right:1.5px solid var(--ink-2);
+  border-bottom:1.5px solid var(--ink-2);transform:rotate(45deg);transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq__a{padding:0 0 1.25rem 2.25rem;font-size:var(--fs-sm);line-height:1.9;color:var(--ink-2)}
+
+/* ── フォーム ── */
+.form{display:grid;gap:1.1rem}
+.fld label{display:block;font-size:var(--fs-sm);font-weight:700;margin-bottom:.4rem}
+.req,.opt{display:inline-block;margin-left:.45rem;padding:.06rem .42rem;border-radius:2px;
+  font-family:var(--f-num);font-size:.625rem;font-weight:600;letter-spacing:.06em;vertical-align:.1em}
+.req{background:var(--amber);color:var(--navy)}
+.opt{background:rgba(22,32,43,.1);color:var(--ink-2)}
+.fld input,.fld select,.fld textarea{width:100%;padding:.9rem 1rem;border:1px solid var(--line);border-radius:3px;
+  background:#fff;color:var(--ink);font-family:inherit;font-size:1rem;line-height:1.6}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--amber);outline:none}
+.fld .err{display:none;margin:.35rem 0 0;font-size:var(--fs-sm);color:#B3261E}
+.fld[data-bad="true"] input,.fld[data-bad="true"] select,.fld[data-bad="true"] textarea{border-color:#B3261E}
+.fld[data-bad="true"] .err{display:block}
+.privacy{font-size:var(--fs-sm);line-height:1.8;color:var(--ink-2);margin:0}
+.status{display:none;padding:.9rem 1rem;border-radius:3px;font-size:var(--fs-sm);line-height:1.8;background:#FBEAE8;color:#8C2B20}
+.status[data-on]{display:block}
+.done{display:none;text-align:center;padding:2.75rem 1.25rem;background:#fff;border:1px solid var(--line)}
+.done[data-on="true"]{display:block}
+.done__m{width:54px;height:54px;margin:0 auto;border-radius:50%;background:var(--amber);display:grid;place-items:center;color:var(--navy)}
+.done h3{font-weight:700;font-size:var(--fs-h3);margin:1.1rem 0 .5rem}
+.done p{margin:0;font-size:var(--fs-sm);color:var(--ink-2)}
+
+/* ── フッター ── */
+.ft{background:var(--navy);color:rgba(244,242,237,.82);padding:var(--sect) var(--gut) 2.5rem}
+.ft__l{text-align:center;margin-bottom:1.75rem}
+.ft__ja{font-size:1.25rem;font-weight:700;letter-spacing:.2em;color:var(--paper)}
+.ft__en{font-family:var(--f-num);font-size:.5625rem;font-weight:500;letter-spacing:.26em;color:var(--amber);margin-top:.35rem}
+.ft__pic{aspect-ratio:21/9;overflow:hidden;margin-bottom:1.75rem;border-radius:3px}
+.ft__pic img{width:100%;height:100%;object-fit:cover}
+.ft dl{display:grid;grid-template-columns:6em 1fr;gap:.5rem 1rem;margin:0 0 2rem;font-size:var(--fs-sm);line-height:1.8}
+.ft dt{color:rgba(244,242,237,.5)}
+.ft dd{margin:0}
+.ft__cp{font-family:var(--f-num);font-size:.625rem;letter-spacing:.14em;text-align:center;opacity:.55;margin:0}
+
+/* ── 固定バー ── */
+.bar{position:fixed;inset:auto 0 0 0;z-index:40;display:flex;align-items:center;gap:.7rem;
+  padding:.55rem var(--gut);padding-bottom:calc(.55rem + env(safe-area-inset-bottom,0px));
+  background:rgba(244,242,237,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+  transform:translateY(115%);transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.bar[data-on="true"]{transform:none}
+.bar__p{flex:none;line-height:1.25}
+.bar__p b{display:block;font-family:var(--f-num);font-size:1.35rem;font-weight:600;color:var(--amber-d)}
+.bar__p span{font-family:var(--f-num);font-size:.5625rem;font-weight:600;letter-spacing:.1em;color:var(--ink-2)}
+.bar .btn{min-height:54px;font-size:.9375rem}
+@media(min-width:620px){.bar{justify-content:center}.bar .btn{max-width:340px}}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
+.rv[data-in="true"]{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="hd__l"><span class="hd__ja">土間の家</span><span class="hd__en">DOMA GARAGE HOUSE</span></div>
+  <span class="hd__r">残り3区画</span>
+</header>
+
+<!-- ════ ヒーロー ════ -->
+<section class="hero">
+  <div class="hero__pic"><img src="./images/hero.svg" alt="ガレージハウス外観" width="1600" height="1000" fetchpriority="high"></div>
+  <div class="hero__in">
+    <span class="hero__kick">全8区画 / 2026年3月竣工</span>
+    <h1 class="hero__ttl">車を、<em>玄関の中</em>に。</h1>
+    <p class="hero__sub">シャッターを閉めれば、そこは部屋です。天井高3.6m、床は駐車場基準の荷重対応。工具を広げても、リフトを入れても構いません。住まいとガレージを分けない設計にしました。</p>
+    <ul class="hero__spec">
+      <li><p class="k">CEILING</p><p class="v">3.6<i>m</i></p></li>
+      <li><p class="k">GARAGE</p><p class="v">28.6<i>㎡</i></p></li>
+      <li><p class="k">LAYOUT</p><p class="v">2<i>LDK</i></p></li>
+      <li><p class="k">RENT FROM</p><p class="v">16.8<i>万円</i></p></li>
+    </ul>
+    <div class="hero__cta"><a class="btn" href="#visit" data-cta="hero">現地を見学する<small>RESERVATION REQUIRED</small></a></div>
+    <p class="hero__note">見学は予約制です。ご希望の方には図面一式を先にお送りします。</p>
+  </div>
+</section>
+
+<!-- ════ シグネチャー : 図面スペック ════ -->
+<section class="sect" id="spec">
+  <div class="well rv">
+    <p class="eyebrow">Specification</p>
+    <h2 class="h2">文章より、<em>寸法</em>で。</h2>
+    <p class="lead">ガレージハウスを探している方が最初に確認するのは、だいたいこの5つです。先に出しておきます。</p>
+
+    <div class="dwg">
+      <div class="dwg__grid" aria-hidden="true"></div>
+      <div class="dwg__in">
+        <p class="dwg__ttl"><span>DOMA / UNIT TYPE A</span><span>SCALE 1:100</span></p>
+        <ul class="dim">
+          <li>
+            <div class="dim__row">
+              <div><p class="dim__n">ガレージ間口</p><p class="dim__d">シャッター開口の実寸。ミラーを畳まず入ります。</p></div>
+              <p class="dim__v">3,400<i>mm</i></p>
+            </div>
+            <div class="dim__bar" style="--w:78%" aria-hidden="true"><span class="dim__fill"></span></div>
+          </li>
+          <li>
+            <div class="dim__row">
+              <div><p class="dim__n">ガレージ奥行</p><p class="dim__d">全長5.2mのセダン＋作業スペースが残ります。</p></div>
+              <p class="dim__v">8,400<i>mm</i></p>
+            </div>
+            <div class="dim__bar" style="--w:100%" aria-hidden="true"><span class="dim__fill"></span></div>
+          </li>
+          <li>
+            <div class="dim__row">
+              <div><p class="dim__n">天井高</p><p class="dim__d">2柱リフトの設置が可能な高さです（要相談）。</p></div>
+              <p class="dim__v">3,600<i>mm</i></p>
+            </div>
+            <div class="dim__bar" style="--w:84%" aria-hidden="true"><span class="dim__fill"></span></div>
+          </li>
+          <li>
+            <div class="dim__row">
+              <div><p class="dim__n">床荷重</p><p class="dim__d">駐車場基準。ジャッキアップも問題ありません。</p></div>
+              <p class="dim__v">5,400<i>N/㎡</i></p>
+            </div>
+            <div class="dim__bar" style="--w:62%" aria-hidden="true"><span class="dim__fill"></span></div>
+          </li>
+          <li>
+            <div class="dim__row">
+              <div><p class="dim__n">住居部 専有</p><p class="dim__d">2LDK。ガレージからそのまま室内へ上がれます。</p></div>
+              <p class="dim__v">54.2<i>㎡</i></p>
+            </div>
+            <div class="dim__bar" style="--w:70%" aria-hidden="true"><span class="dim__fill"></span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">上記はAタイプの数値です。B・Cタイプは間口が異なります。詳細図面は見学予約時にお渡しします。</p>
+  </div>
+</section>
+
+<!-- ════ 設備 ════ -->
+<section class="sect sect--alt" id="equip">
+  <div class="wide rv">
+    <p class="eyebrow">Equipment</p>
+    <h2 class="h2">ガレージの中に、<br>水道と電源があります。</h2>
+    <p class="lead">後から引くと高くつくものを、最初から入れてあります。</p>
+    <ul class="uses">
+      <li class="use"><h3 class="use__t"><span>01</span>200V電源</h3><p class="use__d">EV充電にも溶接機にも使えます。ブレーカーは住居部と別系統です。</p></li>
+      <li class="use"><h3 class="use__t"><span>02</span>給排水・スロップシンク</h3><p class="use__d">洗車も、工具や部品の洗浄もガレージ内で完結します。</p></li>
+      <li class="use"><h3 class="use__t"><span>03</span>換気・排気ダクト</h3><p class="use__d">エンジン始動時の排気を屋外へ。塗装作業にも対応します。</p></li>
+    </ul>
+    <ul class="gal" style="margin-top:2rem">
+      <li><figure><img src="./images/int-02.svg" alt="ガレージ内部" width="1000" height="750" loading="lazy"><figcaption><b>01</b>土間コンクリート仕上げ。オイル染みが目立ちにくい配合。</figcaption></figure></li>
+      <li><figure><img src="./images/int-01.svg" alt="住居との接続部" width="1000" height="750" loading="lazy"><figcaption><b>02</b>ガレージから直接リビングへ。雨に濡れずに上がれます。</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ════ 区画 ════ -->
+<section class="sect sect--navy" id="units">
+  <div class="well rv">
+    <p class="eyebrow">Availability</p>
+    <h2 class="h2">残りは<em>3区画</em>です。</h2>
+    <p class="lead">先着順です。仮押さえは承っていません。</p>
+    <ul class="units">
+      <li class="unit"><span class="unit__no">A-1</span><div><p class="unit__t">Aタイプ／角区画</p><p class="unit__d">間口3.4m・南東角・16.8万円</p></div><span class="unit__s">空室</span></li>
+      <li class="unit unit--sold"><span class="unit__no">A-2</span><div><p class="unit__t">Aタイプ</p><p class="unit__d">間口3.4m・16.8万円</p></div><span class="unit__s">契約済</span></li>
+      <li class="unit unit--sold"><span class="unit__no">A-3</span><div><p class="unit__t">Aタイプ</p><p class="unit__d">間口3.4m・16.8万円</p></div><span class="unit__s">契約済</span></li>
+      <li class="unit"><span class="unit__no">B-1</span><div><p class="unit__t">Bタイプ／2台可</p><p class="unit__d">間口5.6m・19.8万円</p></div><span class="unit__s">空室</span></li>
+      <li class="unit unit--sold"><span class="unit__no">B-2</span><div><p class="unit__t">Bタイプ</p><p class="unit__d">間口5.6m・19.8万円</p></div><span class="unit__s">契約済</span></li>
+      <li class="unit"><span class="unit__no">C-1</span><div><p class="unit__t">Cタイプ／メゾネット</p><p class="unit__d">間口3.4m・3LDK・21.5万円</p></div><span class="unit__s">空室</span></li>
+    </ul>
+    <p class="fine">賃料は共益費8,000円を含みません。敷金2ヶ月・礼金なし。契約は普通借家契約（2年）です。表示は税込です。</p>
+  </div>
+</section>
+
+<!-- ════ 声 ════ -->
+<section class="sect" id="voices">
+  <div class="wide rv">
+    <p class="eyebrow">Residents</p>
+    <h2 class="h2">住んでいる方の話</h2>
+    <ul class="voices">
+      <li class="voice">
+        <div class="voice__top"><div class="voice__av"><img src="./images/v-01.svg" alt="" width="400" height="400" loading="lazy"></div><div><p class="voice__nm">Sさん</p><p class="voice__ag">38 / 旧車2台</p></div></div>
+        <p class="voice__h">冬の朝、家の中で暖機できる</p>
+        <p class="voice__b">これが一番でした。以前は月極でしたが、寒い日にエンジンをかけに行くのが苦痛で。今は寝間着のままシャッターを開けています。排気ダクトがあるので室内に匂いも残りません。</p>
+      </li>
+      <li class="voice">
+        <div class="voice__top"><div class="voice__av"><img src="./images/v-02.svg" alt="" width="400" height="400" loading="lazy"></div><div><p class="voice__nm">Tさん</p><p class="voice__ag">45 / バイク3台＋工房</p></div></div>
+        <p class="voice__h">結局、半分は工房になった</p>
+        <p class="voice__b">バイク目当てで入りましたが、200Vがあるので溶接機を置きました。想定していなかった使い方です。天井が高いので、棚を上に伸ばせるのも助かっています。</p>
+      </li>
+    </ul>
+    <p class="fine">個人の感想です。掲載にあたりご本人の同意を得ています。</p>
+  </div>
+</section>
+
+<!-- ════ フォーム ════ -->
+<section class="sect sect--alt" id="visit">
+  <div class="well rv">
+    <p class="eyebrow">Visit</p>
+    <h2 class="h2">現地見学のご予約</h2>
+    <p class="lead">担当より1営業日以内にご連絡します。見学時に契約を求めることはありません。</p>
+
+    <div class="done" id="done" role="status" aria-live="polite">
+      <div class="done__m"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>ご予約を受け付けました</h3>
+      <p>1営業日以内にご連絡します。<br>あわせて図面一式をメールでお送りします。</p>
+    </div>
+
+    <form class="form" id="form" novalidate>
+      <div class="fld" data-f="name"><label for="i-name">お名前<span class="req">必須</span></label><input id="i-name" name="name" type="text" autocomplete="name" placeholder="山田 太郎"><p class="err">お名前をご入力ください</p></div>
+      <div class="fld" data-f="tel"><label for="i-tel">電話番号<span class="req">必須</span></label><input id="i-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="09012345678"><p class="err">電話番号をご確認ください</p></div>
+      <div class="fld" data-f="email"><label for="i-email">メールアドレス<span class="req">必須</span></label><input id="i-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="example@mail.com"><p class="err">メールアドレスをご確認ください</p></div>
+      <div class="fld" data-f="unit"><label for="i-unit">ご興味のある区画<span class="req">必須</span></label>
+        <select id="i-unit" name="unit"><option value="">選んでください</option><option>A-1（角区画・16.8万円）</option><option>B-1（2台可・19.8万円）</option><option>C-1（メゾネット・21.5万円）</option><option>まだ決めていない</option></select>
+        <p class="err">選択してください</p></div>
+      <div class="fld"><label for="i-car">お停めになる車両<span class="opt">任意</span></label><input id="i-car" name="vehicle" type="text" placeholder="例：ポルシェ 911（993）／全長4.25m"></div>
+      <div class="fld"><label for="i-date">見学希望日<span class="opt">任意</span></label><input id="i-date" name="preferredDate" type="date"></div>
+      <div class="fld"><label for="i-msg">ご質問<span class="opt">任意</span></label><textarea id="i-msg" name="message" placeholder="リフト設置の可否など、気になる点があればご記入ください"></textarea></div>
+      <input type="hidden" name="pageUrl" id="i-url">
+      <div class="sr" aria-hidden="true"><label for="i-hp">入力しないでください</label><input id="i-hp" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="status" id="status" role="alert"></p>
+      <button type="submit" class="btn" data-cta="form">見学を予約する<small>REPLY WITHIN 1 BUSINESS DAY</small></button>
+      <p class="privacy">ご記入いただいた情報は、見学のご案内と資料送付にのみ使用します。第三者への提供は行いません。</p>
+    </form>
+  </div>
+</section>
+
+<!-- ════ FAQ ════ -->
+<section class="sect" id="faq">
+  <div class="well rv">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="h2">よくあるご質問</h2>
+    <div class="faq">
+      <details><summary>ガレージ内でエンジンをかけられますか。</summary><div class="faq__a">はい。排気ダクトと強制換気を備えています。ただし長時間の空吹かしは、近隣への配慮から夜間はお控えいただいています。</div></details>
+      <details><summary>リフトは設置できますか。</summary><div class="faq__a">天井高3.6m・床荷重5,400N/㎡のため、2柱リフトの設置実績があります。アンカー打設を伴うため事前申請が必要です。退去時の原状回復条件は契約前にご説明します。</div></details>
+      <details><summary>ガレージだけ借りられますか。</summary><div class="faq__a">住居部との一体契約のみです。ガレージ単体の賃貸は行っていません。</div></details>
+      <details><summary>ペットは飼えますか。</summary><div class="faq__a">小型犬・猫は2匹まで可能です（敷金1ヶ月加算）。ガレージ内での飼育はご遠慮いただいています。</div></details>
+      <details><summary>法人契約はできますか。</summary><div class="faq__a">可能です。社宅としての利用実績もあります。決算書2期分をご用意ください。</div></details>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="well">
+    <div class="ft__l"><div class="ft__ja">土間の家</div><div class="ft__en">DOMA GARAGE HOUSE</div></div>
+    <div class="ft__pic"><img src="./images/mood.svg" alt="夜景" width="1400" height="600" loading="lazy"></div>
+    <dl>
+      <dt>所在地</dt><dd>埼玉県熊谷市万吉1234-5</dd>
+      <dt>アクセス</dt><dd>JR籠原駅より車8分／関越道 花園ICより12分</dd>
+      <dt>竣工</dt><dd>2026年3月（予定）</dd>
+      <dt>管理</dt><dd>土間不動産株式会社（宅建業免許 埼玉県知事(1)第00000号）</dd>
+      <dt>電話</dt><dd>048-123-4567（10:00–18:00 / 水曜定休）</dd>
+    </dl>
+    <p class="ft__cp">© DOMA GARAGE HOUSE — 架空クライアントによる制作サンプルです</p>
+  </div>
+</footer>
+
+<div class="bar" id="bar">
+  <div class="bar__p"><b>残り3区画</b><span>16.8万円〜 / 2LDK+GARAGE</span></div>
+  <a class="btn" href="#visit" data-cta="bar">見学を予約する</a>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var track=function(n,p){if(typeof window.gtag==='function')window.gtag(n,p||{});};
+
+  var bar=document.getElementById('bar'),hero=document.querySelector('.hero'),vs=document.getElementById('visit');
+  function tb(){var p=hero.getBoundingClientRect().bottom<0,a=vs.getBoundingClientRect().top<window.innerHeight*0.85;
+    bar.setAttribute('data-on',(p&&!a)?'true':'false');}
+  tb();window.addEventListener('scroll',tb,{passive:true});window.addEventListener('resize',tb,{passive:true});
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){e.target.setAttribute('data-in','true');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});
+  [].slice.call(document.querySelectorAll('.rv')).forEach(function(el){io.observe(el);});
+
+  [].slice.call(document.querySelectorAll('[data-cta]')).forEach(function(el){
+    el.addEventListener('click',function(){track('cta_click',{position:el.dataset.cta});});});
+
+  var form=document.getElementById('form'),st=document.getElementById('status'),done=document.getElementById('done'),started=false;
+  form.addEventListener('input',function(){if(!started){started=true;track('form_start');}});
+  function bad(n,is){var f=form.querySelector('[data-f="'+n+'"]');if(f)f.setAttribute('data-bad',String(is));}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var btn=form.querySelector('button[type=submit]'),fd=new FormData(form),d={};
+    fd.forEach(function(v,k){d[k]=String(v);});d.pageUrl=location.href;
+    var ok=true;
+    [['name',d.name.trim().length>0],
+     ['tel',/^[0-9+\-() ]{10,}$/.test(d.tel.trim())],
+     ['email',/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())],
+     ['unit',d.unit.trim().length>0]
+    ].forEach(function(p){bad(p[0],!p[1]);if(!p[1])ok=false;});
+    if(!ok){var f=form.querySelector('[data-bad="true"] input,[data-bad="true"] select');if(f)f.focus();return;}
+    btn.disabled=true;btn.textContent='送信中…';st.removeAttribute('data-on');
+    fetch('/api/visits',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){if(!r.ok)throw 0;
+        track('form_submit',{unit:d.unit});
+        form.style.display='none';done.setAttribute('data-on','true');
+        done.scrollIntoView({behavior:'smooth',block:'center'});})
+      .catch(function(){st.setAttribute('data-on','');
+        st.textContent='送信できませんでした。恐れ入りますが 048-123-4567 までお電話ください。';
+        btn.disabled=false;btn.textContent='見学を予約する';});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600" role="img" aria-label="夜景" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="gn7" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter><radialGradient id="rg8" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#24405C" stop-opacity=".92"/>
+        <stop offset=".45" stop-color="#24405C" stop-opacity=".62"/>
+        <stop offset=".75" stop-color="#24405C" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#24405C" stop-opacity="0"/>
+      </radialGradient><radialGradient id="rg9" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#3A2E22" stop-opacity=".92"/>
+        <stop offset=".45" stop-color="#3A2E22" stop-opacity=".62"/>
+        <stop offset=".75" stop-color="#3A2E22" stop-opacity=".22"/>
+        <stop offset="1" stop-color="#3A2E22" stop-opacity="0"/>
+      </radialGradient><radialGradient id="lg10" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.1375"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient></defs>
+
+  <rect width="1400" height="600" fill="#16202B"/>
+  <ellipse cx="1036.2508054936188" cy="191.0399596852949" rx="619.063159989666" ry="313.9883064675705" fill="url(#rg8)"/><ellipse cx="1071.4037948684418" cy="443.8027453474933" rx="794.5722714039875" ry="231.22426847428144" fill="url(#rg9)"/>
+  <ellipse cx="671.1516115387203" cy="168.00000000000003" rx="784.0000000000001" ry="264" fill="url(#lg10)"/>
+  <rect width="1400" height="600" filter="url(#gn7)" opacity="0.055" style="mix-blend-mode:multiply"/>
+</svg>

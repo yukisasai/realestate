@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="OGP" preserveAspectRatio="xMidYMid slice">
+<defs><filter id="gn2" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter></defs>
+
+  <rect width="1200" height="630" fill="#D6DEE6"/>
+  <ellipse cx="840" cy="126" rx="528" ry="189" fill="#fff" opacity=".4" style="filter:blur(63px)"/>
+  <rect y="415.8" width="1200" height="214.2" fill="#B4B7B5"/>
+  
+    <rect x="168.00000000000003" y="163.8" width="864" height="252" fill="#D99A2B" fill-opacity=".07" stroke="#16202B" stroke-width="2.205"/>
+    <path d="M168.00000000000003 163.8 L600 98.28000000000002 L1032 163.8" fill="#D99A2B" fill-opacity=".12" stroke="#16202B" stroke-width="2.205"/>
+    <!-- ガレージシャッター -->
+    <rect x="237.12000000000003" y="259.56" width="397.44" height="156.24" fill="#16202B" fill-opacity=".1" stroke="#16202B" stroke-width="2.205"/>
+    <line x1="237.12000000000003" y1="281.88" x2="634.5600000000001" y2="281.88" stroke="#16202B" stroke-width="1.323" opacity=".55"/><line x1="237.12000000000003" y1="304.2" x2="634.5600000000001" y2="304.2" stroke="#16202B" stroke-width="1.323" opacity=".55"/><line x1="237.12000000000003" y1="326.52" x2="634.5600000000001" y2="326.52" stroke="#16202B" stroke-width="1.323" opacity=".55"/><line x1="237.12000000000003" y1="348.84000000000003" x2="634.5600000000001" y2="348.84000000000003" stroke="#16202B" stroke-width="1.323" opacity=".55"/><line x1="237.12000000000003" y1="371.15999999999997" x2="634.5600000000001" y2="371.15999999999997" stroke="#16202B" stroke-width="1.323" opacity=".55"/><line x1="237.12000000000003" y1="393.48" x2="634.5600000000001" y2="393.48" stroke="#16202B" stroke-width="1.323" opacity=".55"/><line x1="237.12000000000003" y1="415.8" x2="634.5600000000001" y2="415.8" stroke="#16202B" stroke-width="1.323" opacity=".55"/>
+    <!-- 窓 -->
+    <rect x="703.68" y="204.12" width="224.64000000000001" height="75.6" fill="#D99A2B" fill-opacity=".3" stroke="#16202B" stroke-width="2.205"/>
+    <rect x="703.68" y="304.92" width="224.64000000000001" height="60.48" fill="#D99A2B" fill-opacity=".18" stroke="#16202B" stroke-width="2.205"/>
+    <!-- 車のシルエット -->
+    <path d="M292.76160000000004 415.8 l39.744 -24.998400000000004 h166.9248 l47.6928 24.998400000000004 z" fill="#16202B" fill-opacity=".3"/>
+    <circle cx="340.4544" cy="415.8" r="19.872" fill="#16202B" fill-opacity=".45"/>
+    <circle cx="475.58400000000006" cy="415.8" r="19.872" fill="#16202B" fill-opacity=".45"/>
+  <line x1="0" y1="415.8" x2="1200" y2="415.8" stroke="#16202B" stroke-width="2.205" opacity=".6"/>
+  <rect width="1200" height="630" filter="url(#gn2)" opacity="0.06" style="mix-blend-mode:multiply"/>
+</svg>
